@@ -131,13 +131,15 @@ def play():
     current_room = "cell" 
     print("Type 'help' for a list of commands")
     room_descipription = rooms[current_room]["description"] #description
+    room_items = rooms[current_room]["items"]
+    
     locked = rooms[current_room]['locked_exit'] # is exit locked
     lockedM = rooms[current_room]['locked_message'] # locked message
     print(room_descipription) 
 
     while True:  
         room_exits = rooms[current_room]['exits'] #location of exit 
-        
+        print(room_items)
         action = input('> ').strip().lower()
         go_action = action.split()
         if action == 'go':
