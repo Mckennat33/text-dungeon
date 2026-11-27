@@ -141,7 +141,7 @@ def play():
         action = input('> ').strip().lower()
         go_action = action.split()
         if action == 'go':
-            print('Go where? tyr: go north')
+            print('Go where? try: go north')
         elif len(go_action) == 2 and go_action[0] == 'go' and go_action[1] in room_exits: 
             if locked == True:
                 print(lockedM)
